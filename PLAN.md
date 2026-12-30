@@ -1626,3 +1626,56 @@ wrangler.toml
 - PLAN.md کامل است (با superseding در 32.2).
 - README.md، .env.example، .gitignore، docs/image-prompts.md آماده‌اند.
 - مرحلهٔ بعد: فاز 0 (Bootstrap). منتظر تأیید کاربر برای شروع پیاده‌سازی.
+---
+
+## 33. بلاگ، SEO و آنالیتیکس (Blog, SEO & Analytics)
+
+### 33.1 بلاگ (Blog)
+- مسیر: `/blog` و `/blog/[slug]`.
+- محتوا: MDX یا جدول `BlogPost` در D1 (title, slug, content, publishedAt, tags, readingTime, author).
+- حداقل 1000 کلمه در هر مقاله.
+- کامپوننت‌های قابل استفاده: BlogHero, TableOfContents, Callout, CodeBlock, Image, FAQ, CTA, RelatedPosts.
+- Schema.org: Article + FAQPage JSON-LD.
+- Open Graph + Twitter Card + canonical URL.
+- sitemap.xml و robots.txt تولید می‌شوند.
+
+### 33.2 SEO
+- Title tag 50-60 کاراکتر، meta description 150-160 کاراکتر.
+- H1 منحصر به فرد، H2/H3 سلسله‌مراتبی.
+- internal links به /pricing, /features, مقالات مرتبط.
+- hreflang برای fa/en.
+- OG image پویا.
+
+### 33.3 آنالیتیکس و گزارش رشد (Analytics)
+- ثبت page views, unique IPs, sources (direct/search/social/referral/ai).
+- ثبت crawler hits (Googlebot, Bingbot, GPTBot, OAI-SearchBot).
+- SXO events: scroll_50, scroll_90, CTA clicks.
+- Web Vitals: LCP, CLS, INP.
+- پنل ادمین: داشبورد رشد با نمودارها (Tremor).
+- گزارش هفتگی/روزانه قابل کپی برای AI (مثل فرمت GeoScan).
+- شناسایی 404 ها و پیشنهاد محتوا.
+
+### 33.4 قابلیت‌های پیشرفته ادمین (Advanced Admin)
+- مدیریت کاربران (مسدود/فعال، تغییر پلن، refund دستی).
+- مدیریت پلن‌ها (ایجاد/ویرایش/غیرفعال).
+- مدیریت کارت‌های بانکی (چرخش، limit، reset).
+- بررسی پرداخت‌ها (تأیید/رد با دلیل).
+- فروشگاه اکانت (افزودن/ویرایش/فروش).
+- داشبورد آنالیتیکس و رشد.
+- مدیریت مقالات بلاگ (CRUD + preview + publish).
+- Feature flags (فعال/غیرفعال قابلیت‌ها بدون deploy).
+- Audit log (همهٔ اقدامات ادمین).
+- تنظیمات سیستم (AI provider, cron, limits).
+- اعلان‌ها (Telegram bot به ادمین).
+
+### 33.5 پیشنهادات اضافی (پذیرفته‌شده)
+1. **Blog module** با MDX + DB.
+2. **Growth report generator** (فرمت قابل کپی برای AI).
+3. **SEO automation** (sitemap, robots, JSON-LD).
+4. **Admin analytics dashboard** (Tremor charts).
+5. **Content calendar** (2 مقاله/هفته + 1 pillar/ماه).
+6. **Refresh candidates** (به‌روزرسانی مقالات قدیمی بر اساس گزارش).
+7. **Help center / docs** (راهنمای کاربر).
+8. **Status page** (uptime).
+9. **API keys** برای توسعه‌دهندگان (future).
+10. **Webhook outbound** برای ادغام با سایر سرویس‌ها.
