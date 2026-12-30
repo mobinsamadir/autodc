@@ -1703,4 +1703,15 @@ wrangler.toml
 - **APK (future):** امکان افزودن wrapper برای اندروید (Capacitor/TWA) بعداً.
 - **Touch targets:** حداقل 44px.
 - **Performance:** LCP < 2.5s، CLS < 0.1، INP < 200ms روی موبایل.
-- **Install prompt:** A2HS (Add to Home Screen) پس از 2 بازدید.
+- **Install prompt:** A2HS (Add to Home Screen) پس از 2 بازدید.---
+
+### 33.8 پیشنهادات بهبود تأییدشده (Approved Improvements)
+1. **A2HS install prompt** (PWA) — Phase 9.
+2. **Service worker** برای offline fallback — Phase 9.
+3. **Lazy loading** تصاویر بلاگ — Phase 9.
+4. **Skeleton loading states** — اضافه شد (app/loading.tsx).
+5. **prefers-reduced-motion** برای انیمیشن‌ها — Phase 9.
+6. **Dark mode** (اختیاری) — Phase 9 (کاربران موبایل تاریکی را ترجیح می‌دهند).
+7. **Nonce-based CSP** در production — Phase 10.
+8. **Image optimization** با next/image — Phase 9.
+9. **Web Vitals reporting** به آنالیتیکس — Phase 10.
