@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const protectedPaths = ["/dashboard", "/accounts", "/inbox", "/responses", "/settings", "/onboarding", "/usage"];
+const protectedPaths = ["/dashboard", "/accounts", "/inbox", "/responses", "/settings", "/onboarding", "/usage", "/admin"];
 
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -17,5 +17,5 @@ export function proxy(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/dashboard/:path*", "/accounts/:path*", "/inbox/:path*", "/responses/:path*", "/settings/:path*", "/onboarding/:path*", "/usage/:path*"],
+  matcher: ["/dashboard/:path*", "/accounts/:path*", "/inbox/:path*", "/responses/:path*", "/settings/:path*", "/onboarding/:path*", "/usage/:path*", "/admin/:path*"],
 };
