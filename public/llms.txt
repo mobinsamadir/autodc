@@ -1,0 +1,20 @@
+# AutoDC
+
+> AutoDC (Auto Direct Comments) is a SaaS that automates replies to DMs and comments on Instagram, YouTube, Telegram and more using AI, default replies, and rotating replies.
+
+## About
+- Website: https://autodc.ir
+- Blog: https://autodc.ir/blog
+- Pricing: https://autodc.ir/pricing
+- Features: https://autodc.ir/features
+
+## Key Topics
+- Instagram DM automation
+- YouTube comment auto-reply
+- Telegram bot auto-reply
+- AI-powered social replies
+- Card-to-card payment SaaS
+- Cloudflare free hosting
+
+## Contact
+- Email: support@autodc.ir

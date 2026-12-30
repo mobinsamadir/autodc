@@ -1678,4 +1678,29 @@ wrangler.toml
 7. **Help center / docs** (راهنمای کاربر).
 8. **Status page** (uptime).
 9. **API keys** برای توسعه‌دهندگان (future).
-10. **Webhook outbound** برای ادغام با سایر سرویس‌ها.
+10. **Webhook outbound** برای ادغام با سایر سرویس‌ها.---
+
+### 33.6 پیشنهادات تأییدشده (Approved Additions)
+1. `llms.txt` برای crawler های AI.
+2. RSS feed برای بلاگ.
+3. OG image پویا.
+4. Error boundaries در layout ها.
+5. Env validation با Zod در startup.
+6. Soft delete (deletedAt) برای User/Account.
+7. Audit log برای اقدامات ادمین.
+8. Feature flags در DB.
+9. Onboarding wizard برای اتصال اولین اکانت.
+10. Usage dashboard (پیام‌ها، AI token، سقف ماهانه).
+11. CSP/HSTS/X-Frame-Options headers.
+12. Help center / docs + Status page.
+13. Newsletter/email capture.
+14. Cookie consent (GDPR).
+
+### 33.7 موبایل و PWA (Mobile & PWA)
+- **Mobile-first:** همهٔ صفحات responsive (Tailwind breakpoints).
+- **داشبورد:** sidebar در موبایل به bottom nav تبدیل می‌شود.
+- **PWA:** manifest.json + service worker + icons (192/512) + offline fallback.
+- **APK (future):** امکان افزودن wrapper برای اندروید (Capacitor/TWA) بعداً.
+- **Touch targets:** حداقل 44px.
+- **Performance:** LCP < 2.5s، CLS < 0.1، INP < 200ms روی موبایل.
+- **Install prompt:** A2HS (Add to Home Screen) پس از 2 بازدید.

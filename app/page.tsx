@@ -20,6 +20,23 @@ export default function Home() {
           ثبت‌نام
         </a>
       </div>
+
+      {/* Newsletter */}
+      <section className="mt-12 w-full max-w-md rounded-xl border p-6">
+        <h2 className="text-lg font-bold text-primary">عضویت در خبرنامه</h2>
+        <p className="mt-1 text-sm text-foreground/60">آخرین مقالات و به‌روزرسانی‌ها را دریافت کنید.</p>
+        <form className="mt-4 flex gap-2">
+          <input
+            type="email"
+            placeholder="ایمیل شما"
+            className="flex-1 rounded-lg border px-3 py-2 text-sm"
+            dir="ltr"
+          />
+          <button type="submit" className="rounded-lg bg-primary px-4 py-2 text-sm text-white">
+            عضویت
+          </button>
+        </form>
+      </section>
     </main>
   );
 }
