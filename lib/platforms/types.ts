@@ -1,10 +1,14 @@
-// Platform adapter interface
-// Implemented in Phase 1
+export interface PlatformMessage {
+  externalId: string;
+  sender: string;
+  content: string;
+  type: "dm" | "comment";
+  receivedAt: Date;
+}
 
 export interface PlatformAdapter {
   platform: string;
-  fetchNewMessages(account: unknown, since: Date): Promise<unknown[]>;
-  sendMessage(account: unknown, to: string, text: string): Promise<void>;
-  replyComment(account: unknown, commentId: string, text: string): Promise<void>;
-  verifyWebhook(req: Request): boolean;
+  listNewMessages(accountId: string, cursor?: string): Promise<PlatformMessage[]>;
+  sendReply(accountId: string, recipientId: string, text: string, type: "dm" | "comment"): Promise<void>;
+  refreshToken(accountId: string): Promise<void>;
 }
